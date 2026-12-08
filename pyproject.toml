@@ -7,40 +7,40 @@ name = "pyapikey"
 version = "0.0.14"
 requires-python = ">=3.14"
 authors = [
-	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" }
+	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" },
 ]
 maintainers = [
-	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" }
+	{ name = "Mark Veltzer", email = "mark.veltzer@gmail.com" },
 ]
 description = "access api keys from code"
 readme = "README.md"
 license = "MIT"
-keywords=[
-    "api",
-    "key",
-    "python",
-    "secret",
+keywords = [
+	"api",
+	"key",
+	"python",
+	"secret",
 ]
 classifiers = [
-    "Development Status :: 4 - Beta",
-    "Environment :: Console",
-    "Operating System :: OS Independent",
-    "Programming Language :: Python",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.14",
-    "Topic :: Utilities",
-    "License :: OSI Approved :: MIT License",
+	"Development Status :: 4 - Beta",
+	"Environment :: Console",
+	"Operating System :: OS Independent",
+	"Programming Language :: Python",
+	"Programming Language :: Python :: 3",
+	"Programming Language :: Python :: 3 :: Only",
+	"Programming Language :: Python :: 3.14",
+	"Topic :: Utilities",
+	"License :: OSI Approved :: MIT License",
 ]
 dependencies = [
 ]
 
 [dependency-groups]
 dev = [
-    "pyrefly",
-    "pytest",
-    "ruff",
-    "sphinx",
+	"pyrefly",
+	"pytest",
+	"ruff",
+	"sphinx",
 ]
 
 [project.urls]
@@ -63,18 +63,18 @@ packages = ["src/pyapikey"]
 
 [tool.hatch.build.targets.sdist]
 include = [
-    "src/pyapikey/",
-    "README.md",
-    "LICENSE",
-    "pyproject.toml"
+	"src/pyapikey/",
+	"README.md",
+	"LICENSE",
+	"pyproject.toml",
 ]
 exclude = [
-    ".gitignore",
-    ".github/",
-    "tests/",
-    "docs/",
-    "config/",
-    "*.md",
+	".gitignore",
+	".github/",
+	"tests/",
+	"docs/",
+	"config/",
+	"*.md",
 ]
 
 [tool.pyrefly]
@@ -84,8 +84,8 @@ exclude = [
 min-severity = "warn"
 python-version = "3.14"
 search-path = [
-    "src",
-    ".",
+	"src",
+	".",
 ]
 
 [tool.pyrefly.errors]
