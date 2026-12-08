@@ -1,4 +1,4 @@
-""" initalizing of the pyapikey package """
+"""initalizing of the pyapikey package"""
 
 from pyapikey.core import get_key
 
